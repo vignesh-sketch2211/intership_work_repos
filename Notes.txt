@@ -155,3 +155,36 @@ empty --->works only on initial render
 non-empty ----> works whenever state update 
 
  
+
+ schema  ---->structure of data
+ Model ---> is a function which help to create data based on schema 
+
+user ----> client ---> server 
+
+const {title , desc , status }=req.body /// desrtucture method
+const title = req.body.title 
+const desc = req.body.desc
+const status = req.body.staus 
+
+
+
+Authentication
+
+crypt.js ----> password hashing library
+
+user  name: , password : , mail : 
+
+   (password,8) ----> password change around 
+
+   hash()-- during registeration it wil hash the plain password
+   compare() --- during login it will hash compare with exisiting hashed password
+
+
+http vs websockets    
+
+websocket ---> commmunication PROTOCOL
+socket.io ---> Library that provides event based real time commmunication
+
+
+
+
