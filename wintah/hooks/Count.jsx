@@ -3,7 +3,6 @@ import { Button } from '@/components/ui/button'
 
 const Count = () => {
   const [count, setCount] = useState(0)
-  const [isVisible, setIsVisible] = useState(true)
 
   useEffect(() => {
     console.log('UseEffect called')

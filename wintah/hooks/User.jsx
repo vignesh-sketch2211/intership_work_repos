@@ -1,4 +1,4 @@
-import React, { useState, useEffect } from 'react'
+import { useState, useEffect } from 'react'
 
 export const Users = () => {
     const [products, setProducts] = useState([])
@@ -41,7 +41,7 @@ export const Users = () => {
                 ...prev,
                 { ...newUser, id: newUser.id || Date.now(), name: 'Test User', email: 'testuser@example.com' }
             ])
-        } catch (e) {
+        } catch {
             setUsers(prev => [
                 ...prev,
                 { id: Date.now(), name: 'Test User', email: 'testuser@example.com' }

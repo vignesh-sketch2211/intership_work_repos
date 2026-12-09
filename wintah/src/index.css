@@ -1,1 +1,44 @@
-body { margin: 0; }
+@import "tailwindcss";
+@import "tw-animate-css";
+
+@theme inline {
+  --color-ring: var(--ring);
+  --color-input: var(--input);
+  --color-border: var(--border);
+  --color-destructive: var(--destructive);
+  --color-accent-foreground: var(--accent-foreground);
+  --color-accent: var(--accent);
+  --color-muted-foreground: var(--muted-foreground);
+  --color-muted: var(--muted);
+  --color-secondary-foreground: var(--secondary-foreground);
+  --color-secondary: var(--secondary);
+  --color-primary-foreground: var(--primary-foreground);
+  --color-primary: var(--primary);
+  --color-card-foreground: var(--card-foreground);
+  --color-card: var(--card);
+  --color-foreground: var(--foreground);
+  --color-background: var(--background);
+}
+
+:root {
+  --background: #f4f4f1;
+  --foreground: #17171a;
+  --card: #ffffff;
+  --card-foreground: #17171a;
+  --primary: #17171a;
+  --primary-foreground: #ffffff;
+  --secondary: #ecece7;
+  --secondary-foreground: #17171a;
+  --muted: #ecece7;
+  --muted-foreground: #66666d;
+  --accent: #635bff;
+  --accent-foreground: #ffffff;
+  --destructive: #dc2626;
+  --border: #dddcd7;
+  --input: #dddcd7;
+  --ring: #635bff;
+}
+
+body {
+  margin: 0;
+}

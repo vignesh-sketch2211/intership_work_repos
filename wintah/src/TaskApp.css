@@ -25,3 +25,16 @@
 .placeholder-page { min-height:60vh; display:flex; flex-direction:column; align-items:center; justify-content:center; }
 .placeholder-page h1 { color:#5d7892; }.placeholder-page p { color:#8a9dad; }
 @media (max-width:600px) { .task-app-main { padding:16px 10px 50px; }.task-navbar nav { padding:0 4px; }.task-navbar button { font-size:11px; }.task-row { align-items:flex-start; }.task-row-actions { margin-left:8px; } }
+
+
+.task-page { max-width:920px; margin:24px auto 0; }
+.task-select-row { display:grid; grid-template-columns:1fr 1fr; gap:11px; }
+.task-hint { margin:0; font-size:12px; color:#5d7185; }
+.task-inline-clear { border:0; background:none; color:#b91c1c; font-size:12px; padding:0 4px; text-decoration:underline; }
+.task-status-ok { margin:12px 0 0; padding:10px 14px; border-radius:6px; background:#dcfce7; color:#166534; font-size:13px; }
+.task-status-select { border:1px solid #d8e2ec; border-radius:5px; background:#edf3f8; color:#33495f; font-size:11px; padding:0 6px; height:26px; }
+.task-modal-backdrop { position:fixed; inset:0; z-index:50; background:rgba(15,23,42,.45); display:flex; align-items:center; justify-content:center; padding:16px; }
+.task-modal { width:min(460px,100%); background:#fff; border-radius:10px; padding:22px; display:grid; gap:12px; box-shadow:0 20px 50px rgba(0,0,0,.18); }
+.task-modal h3 { margin:0; font-size:18px; color:#26384a; }
+.task-modal p { margin:0; font-size:13px; color:#53677b; line-height:1.6; }
+@media (max-width:600px) { .task-select-row { grid-template-columns:1fr; } }

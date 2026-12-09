@@ -1,19 +1,24 @@
-// const aiClient = require("../config/openRounter");
+const OpenAI = require('openai');
 
+let cachedClient = null;
+let cachedApiKey = null;
 
-// const aiClient = new openai.OpenAI({
-//     baseURL: "https://openrouter.ai",
-//     apiKey: process.env.OPENROUNTER_API_KEY
-// });
-// module.exports = aiClient;
+const getAiClient = () => {
+  const apiKey = (process.env.OPENROUTER_API_KEY || '').trim();
+  if (!apiKey || apiKey === 'your_openrouter_api_key_here') {
+    return null;
+  }
 
+  if (!cachedClient || cachedApiKey !== apiKey) {
+    cachedClient = new OpenAI({
+      apiKey,
+      baseURL: 'https://openrouter.ai/api/v1',
+      timeout: 25000,
+    });
+    cachedApiKey = apiKey;
+  }
 
-const OpenAI = require("openai");
+  return cachedClient;
+};
 
-const aiClient = new OpenAI({
-  apiKey: process.env.OPENROUTER_API_KEY,
-  baseURL: "https://openrouter.ai/api/v1",
-});
-
-module.exports = aiClient;
-
+module.exports = { getAiClient };
