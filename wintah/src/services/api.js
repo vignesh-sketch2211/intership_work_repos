@@ -1,6 +1,6 @@
 import axios from 'axios'
 
-const envApiUrl = (import.meta.env.VITE_API_URL || '').trim().replace(/\/+$/, '')
+const envApiUrl = 'https://intership-work-repos.onrender.com'
 
 export const API_BASE_URL = envApiUrl || (import.meta.env.DEV ? 'http://localhost:3000' : '')
 
