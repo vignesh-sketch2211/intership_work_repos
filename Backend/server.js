@@ -94,6 +94,7 @@ app.use('/tasks', require('./routes/Taskroutes'));
 app.use('/ai', require('./routes/aiRounter'));
 app.use('/api', require('./routes/uploadRounter'));
 app.use('/messages', require('./routes/messageRoutes'));
+app.use('/pdfs', require('./routes/pdfRoutes'));
 
 // Root API health endpoint
 app.get('/api', (_req, res) => {

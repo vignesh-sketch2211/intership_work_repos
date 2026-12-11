@@ -10,6 +10,7 @@ import ProductDetails from '../pages/ProductDetails.jsx'
 import Task from '../pages/Task.jsx'
 import AIchat from '../pages/AIchat.jsx'
 import Chat from '../pages/Chat.jsx'
+import PdfChat from '../pages/PdfChat.jsx'
 import Login from '../pages/Login.jsx'
 import Register from '../pages/Register.jsx'
 import './App.css'
@@ -20,6 +21,7 @@ const TAB_ROUTES = {
   task: '/task',
   ai: '/ai',
   chat: '/chat',
+  'pdf-chat': '/pdf-chat',
   products: '/products',
   about: '/about',
   service: '/service',
@@ -66,6 +68,14 @@ function App() {
             element={
               <ProtectedRoute>
                 <Chat />
+              </ProtectedRoute>
+            }
+          />
+          <Route
+            path="/pdf-chat"
+            element={
+              <ProtectedRoute>
+                <PdfChat />
               </ProtectedRoute>
             }
           />

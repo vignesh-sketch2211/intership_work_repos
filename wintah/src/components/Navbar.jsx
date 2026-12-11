@@ -5,6 +5,7 @@ const NAV_ITEMS = [
   { label: 'Home', to: '/' },
   { label: 'Task', to: '/task' },
   { label: 'AI Chat', to: '/ai' },
+  { label: 'PDF Chat', to: '/pdf-chat' },
   { label: 'Chat', to: '/chat' },
   { label: 'Products', to: '/products' },
   { label: 'About', to: '/about' },

@@ -1,8 +1,12 @@
 import axios from 'axios'
 
-const envApiUrl = 'https://intership-work-repos.onrender.com'
+const envApiUrl = import.meta.env.VITE_API_URL?.trim().replace(/\/+$/, '')
 
-export const API_BASE_URL = envApiUrl || (import.meta.env.DEV ? 'http://localhost:3000' : '')
+export const API_BASE_URL =
+  envApiUrl ||
+  (import.meta.env.DEV
+    ? 'http://localhost:3000'
+    : 'https://intership-work-repos.onrender.com')
 
 const TOKEN_STORAGE_KEY = 'auth_token'
 

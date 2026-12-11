@@ -185,6 +185,31 @@ http vs websockets
 websocket ---> commmunication PROTOCOL
 socket.io ---> Library that provides event based real time commmunication
 
+Embedding : is a numerical representation of text, images , audio or other information 
+
+AI embeded model converts information into a vector 
+
+ex : "I love Programm ---> [0.1 , 0.5, 0.9, .....]in
+
+commom similarity method 
+1.cosine similarity 
+2.Dot product 
+3.Euclidean Distance
+
+closer direction : Similar 
+different direction : unsimilar 
 
 
+Vector DB Workflow : original Data user "Suggest funny movi---> embeded model ---> Vector DB ---> Embeded Query -search ----> similarity search ----> result 
 
+
+PDF ChatBox 
+
+1.upload PDF
+2.extract text
+3.split it into chunks
+4. generate embeddings
+5.store vectors in Atlas
+6.Ask question about PDF
+7.retriveve relevant chunks , send it to LLM
+8.Display Ai answer with source information
